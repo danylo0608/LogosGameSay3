@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "groups": [
+        {
+            "id": "christian",
+            "name": "Християнські",
+            "file": "christian.json"
+        }
+    ]
+}
